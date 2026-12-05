@@ -1,8 +1,243 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28T06:31:34.937342Z",
-  "total_new_models": 67,
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T06:17:21.915500Z",
+  "total_new_models": 78,
   "models": [
+    {
+      "model_name": "MiniMax: MiniMax M4",
+      "model_id": "minimax/minimax-m4",
+      "vendor": "minimax",
+      "price": {
+        "input": 0.8,
+        "output": 3.1,
+        "blended": 1.375
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1000000,
+      "published_at": "2026-12-03T15:24:49+00:00"
+    },
+    {
+      "model_name": "Recursive: Flint Latest (free)",
+      "model_id": "~recursive/flint-latest:free",
+      "vendor": "~recursive",
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "blended": 0.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 262144,
+      "published_at": "2026-12-02T23:07:27+00:00"
+    },
+    {
+      "model_name": "Recursive: Flint Latest",
+      "model_id": "~recursive/flint-latest",
+      "vendor": "~recursive",
+      "price": {
+        "input": -1000000.0,
+        "output": -1000000.0,
+        "blended": -1000000.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 262144,
+      "published_at": "2026-12-02T23:07:27+00:00"
+    },
+    {
+      "model_name": "Z.ai: GLM 5.4",
+      "model_id": "z-ai/glm-5.4",
+      "vendor": "z-ai",
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "blended": 2.15
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-12-02T04:47:16+00:00"
+    },
+    {
+      "model_name": "Recursive: Flint 1.1 (free)",
+      "model_id": "recursive/flint-v1.1:free",
+      "vendor": "recursive",
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "blended": 0.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 262144,
+      "published_at": "2026-12-02T21:54:25+00:00"
+    },
+    {
+      "model_name": "Google: Gemini Hydrogen Latest",
+      "model_id": "~google/gemini-hydrogen-latest",
+      "vendor": "~google",
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "blended": 3.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-30T22:02:37+00:00"
+    },
+    {
+      "model_name": "Amazon Ergo",
+      "model_id": "amazon/ergo-1.0",
+      "vendor": "amazon",
+      "price": {
+        "input": 1.0,
+        "output": 3.0,
+        "blended": 1.5
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-12-01T17:50:13+00:00"
+    },
+    {
+      "model_name": "Google: Gemini Neon Latest",
+      "model_id": "~google/gemini-neon-latest",
+      "vendor": "~google",
+      "price": {
+        "input": 3.0,
+        "output": 15.0,
+        "blended": 6.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-30T21:52:59+00:00"
+    },
+    {
+      "model_name": "ScaleDown: Toolcall (free)",
+      "model_id": "scaledown/toolcall:free",
+      "vendor": "scaledown",
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "blended": 0.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "agent",
+        "general",
+        "text"
+      ],
+      "context_length": 1000000,
+      "published_at": "2026-12-01T14:04:25+00:00"
+    },
+    {
+      "model_name": "inclusionAI: Ling 3.2 Air",
+      "model_id": "inclusionai/ling-3.2-air",
+      "vendor": "inclusionai",
+      "price": {
+        "input": 0.5,
+        "output": 1.0,
+        "blended": 0.625
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": 23.0,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 262144,
+      "published_at": "2026-11-25T06:52:40+00:00"
+    },
+    {
+      "model_name": "StepFun: Step 5",
+      "model_id": "stepfun/step-5",
+      "vendor": "stepfun",
+      "price": {
+        "input": 1.0,
+        "output": 2.7,
+        "blended": 1.425
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": 40.0,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-30T06:15:25+00:00"
+    },
+    {
+      "model_name": "MoonshotAI: Kimi Pro Latest",
+      "model_id": "~moonshotai/kimi-pro-latest",
+      "vendor": "~moonshotai",
+      "price": {
+        "input": 0.2403,
+        "output": 8.1523,
+        "blended": 2.2183
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-30T14:10:03+00:00"
+    },
+    {
+      "model_name": "Google: Gemini Carbon Latest",
+      "model_id": "~google/gemini-carbon-latest",
+      "vendor": "~google",
+      "price": {
+        "input": 4.0,
+        "output": 20.0,
+        "blended": 8.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-30T22:02:36+00:00"
+    },
     {
       "model_name": "inclusionAI: Ling 3.2 Flash",
       "model_id": "inclusionai/ling-3.2-flash",
@@ -40,31 +275,13 @@
       "published_at": "2026-11-26T15:01:24+00:00"
     },
     {
-      "model_name": "Upstage: Solar Pro 4 Contributor",
-      "model_id": "upstage/solar-pro-4-contributor",
-      "vendor": "upstage",
-      "price": {
-        "input": 0.09,
-        "output": 0.36,
-        "blended": 0.1575
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 524288,
-      "published_at": "2026-11-24T23:18:24+00:00"
-    },
-    {
       "model_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
       "model_id": "xiaomi/mimo-v2.6-flash-mopd",
       "vendor": "xiaomi",
       "price": {
-        "input": 0.5,
-        "output": 1.0,
-        "blended": 0.625
+        "input": 0.25,
+        "output": 0.5,
+        "blended": 0.3125
       },
       "aa_quality_index": null,
       "aa_intelligence_index": null,
@@ -76,13 +293,31 @@
       "published_at": "2026-11-23T17:57:14+00:00"
     },
     {
-      "model_name": "Upstage: Solar Mini 4.5 (Preview)",
+      "model_name": "Upstage: Solar Mini 4.5",
       "model_id": "upstage/solar-mini-4-5",
       "vendor": "upstage",
       "price": {
         "input": 0.01,
         "output": 0.04,
         "blended": 0.0175
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 524288,
+      "published_at": "2026-11-24T23:18:24+00:00"
+    },
+    {
+      "model_name": "Upstage: Solar Pro 4 Contributor",
+      "model_id": "upstage/solar-pro-4-contributor",
+      "vendor": "upstage",
+      "price": {
+        "input": 0.09,
+        "output": 0.36,
+        "blended": 0.1575
       },
       "aa_quality_index": null,
       "aa_intelligence_index": null,
@@ -103,7 +338,7 @@
         "blended": 0.105
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": 20.1,
+      "aa_intelligence_index": 20.0,
       "categories": [
         "general",
         "text"
@@ -157,7 +392,7 @@
         "blended": 6.0
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": 61.5,
+      "aa_intelligence_index": 62.0,
       "categories": [
         "general",
         "text"
@@ -182,6 +417,60 @@
       ],
       "context_length": 1048576,
       "published_at": "2026-11-18T13:02:57+00:00"
+    },
+    {
+      "model_name": "OpenAI: GPT-6.2 Astra Pro",
+      "model_id": "openai/gpt-6.2-astra-pro",
+      "vendor": "openai",
+      "price": {
+        "input": 8.0,
+        "output": 40.0,
+        "blended": 16.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1050000,
+      "published_at": "2026-11-17T18:00:32+00:00"
+    },
+    {
+      "model_name": "OpenAI: GPT-6.2 Sol",
+      "model_id": "openai/gpt-6.2-sol",
+      "vendor": "openai",
+      "price": {
+        "input": 2.0,
+        "output": 10.0,
+        "blended": 4.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": 57.0,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1050000,
+      "published_at": "2026-11-17T17:59:31+00:00"
+    },
+    {
+      "model_name": "OpenAI: GPT-6.2 Sol Pro (batch)",
+      "model_id": "openai/gpt-6.2-sol-pro:batch",
+      "vendor": "openai",
+      "price": {
+        "input": 1.0,
+        "output": 5.0,
+        "blended": 2.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1050000,
+      "published_at": "2026-11-17T18:00:09+00:00"
     },
     {
       "model_name": "OpenAI: GPT-6.2 Astra (batch)",
@@ -220,8 +509,8 @@
       "published_at": "2026-11-17T18:00:32+00:00"
     },
     {
-      "model_name": "OpenAI: GPT-6.2 Astra Pro",
-      "model_id": "openai/gpt-6.2-astra-pro",
+      "model_name": "OpenAI: GPT-6.2 Astra",
+      "model_id": "openai/gpt-6.2-astra",
       "vendor": "openai",
       "price": {
         "input": 8.0,
@@ -229,13 +518,13 @@
         "blended": 16.0
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": null,
+      "aa_intelligence_index": 62.0,
       "categories": [
         "general",
         "text"
       ],
       "context_length": 1050000,
-      "published_at": "2026-11-17T18:00:32+00:00"
+      "published_at": "2026-11-17T18:00:23+00:00"
     },
     {
       "model_name": "OpenAI: GPT-6.2 Sol Pro",
@@ -256,42 +545,6 @@
       "published_at": "2026-11-17T18:00:09+00:00"
     },
     {
-      "model_name": "OpenAI: GPT-6.2 Sol",
-      "model_id": "openai/gpt-6.2-sol",
-      "vendor": "openai",
-      "price": {
-        "input": 2.0,
-        "output": 10.0,
-        "blended": 4.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": 57.3,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1050000,
-      "published_at": "2026-11-17T17:59:31+00:00"
-    },
-    {
-      "model_name": "OpenAI: GPT-6.2 Astra",
-      "model_id": "openai/gpt-6.2-astra",
-      "vendor": "openai",
-      "price": {
-        "input": 8.0,
-        "output": 40.0,
-        "blended": 16.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": 62.2,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1050000,
-      "published_at": "2026-11-17T18:00:23+00:00"
-    },
-    {
       "model_name": "OpenAI: GPT-6.2 Sol (batch)",
       "model_id": "openai/gpt-6.2-sol:batch",
       "vendor": "openai",
@@ -310,31 +563,13 @@
       "published_at": "2026-11-17T17:59:31+00:00"
     },
     {
-      "model_name": "OpenAI: GPT-6.2 Sol Pro (batch)",
-      "model_id": "openai/gpt-6.2-sol-pro:batch",
-      "vendor": "openai",
-      "price": {
-        "input": 1.0,
-        "output": 5.0,
-        "blended": 2.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1050000,
-      "published_at": "2026-11-17T18:00:09+00:00"
-    },
-    {
       "model_name": "Tencent: Hy4 flash",
       "model_id": "tencent/hy4-flash",
       "vendor": "tencent",
       "price": {
-        "input": 0.035,
-        "output": 0.1405,
-        "blended": 0.0614
+        "input": 0.07,
+        "output": 0.281,
+        "blended": 0.1228
       },
       "aa_quality_index": null,
       "aa_intelligence_index": null,
@@ -355,7 +590,7 @@
         "blended": 2.1375
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": 42.8,
+      "aa_intelligence_index": 43.0,
       "categories": [
         "general",
         "text"
@@ -382,24 +617,6 @@
       "published_at": "2026-11-13T17:45:58+00:00"
     },
     {
-      "model_name": "Thinking Machines: Inkling 2 Small",
-      "model_id": "thinkingmachines/inkling-2-small",
-      "vendor": "thinkingmachines",
-      "price": {
-        "input": 0.15,
-        "output": 0.5,
-        "blended": 0.2375
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": 30.7,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1048576,
-      "published_at": "2026-11-09T22:04:07+00:00"
-    },
-    {
       "model_name": "Google: Gemini 4 Hydrogen (batch)",
       "model_id": "google/gemini-4-hydrogen:batch",
       "vendor": "google",
@@ -418,6 +635,24 @@
       "published_at": "2026-11-12T18:01:00+00:00"
     },
     {
+      "model_name": "Thinking Machines: Inkling 2 Small",
+      "model_id": "thinkingmachines/inkling-2-small",
+      "vendor": "thinkingmachines",
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "blended": 0.2375
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": 31.0,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-09T22:04:07+00:00"
+    },
+    {
       "model_name": "Google: Gemini 4 Hydrogen",
       "model_id": "google/gemini-4-hydrogen",
       "vendor": "google",
@@ -427,7 +662,7 @@
         "blended": 3.0
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": 54.1,
+      "aa_intelligence_index": 54.0,
       "categories": [
         "general",
         "text"
@@ -436,13 +671,13 @@
       "published_at": "2026-11-12T18:01:00+00:00"
     },
     {
-      "model_name": "Baidu: ERNIE-Light-DT-1.0",
-      "model_id": "baidu/ernie-light-dt-1.0-intl",
-      "vendor": "baidu",
+      "model_name": "Google: Gemini 4 Carbon (batch)",
+      "model_id": "google/gemini-4-carbon:batch",
+      "vendor": "google",
       "price": {
-        "input": 1.13,
-        "output": 3.94,
-        "blended": 1.8325
+        "input": 2.0,
+        "output": 10.0,
+        "blended": 4.0
       },
       "aa_quality_index": null,
       "aa_intelligence_index": null,
@@ -450,8 +685,26 @@
         "general",
         "text"
       ],
-      "context_length": 1024000,
-      "published_at": "2026-11-10T17:21:00+00:00"
+      "context_length": 1048576,
+      "published_at": "2026-11-10T16:07:51+00:00"
+    },
+    {
+      "model_name": "Google: Gemini 4 Carbon",
+      "model_id": "google/gemini-4-carbon",
+      "vendor": "google",
+      "price": {
+        "input": 4.0,
+        "output": 20.0,
+        "blended": 8.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": 60.0,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1048576,
+      "published_at": "2026-11-10T16:07:51+00:00"
     },
     {
       "model_name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -472,60 +725,6 @@
       "published_at": "2026-11-10T17:58:53+00:00"
     },
     {
-      "model_name": "Google: Gemini 4 Carbon",
-      "model_id": "google/gemini-4-carbon",
-      "vendor": "google",
-      "price": {
-        "input": 2.0,
-        "output": 10.0,
-        "blended": 4.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": 60.1,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1048576,
-      "published_at": "2026-11-10T16:07:51+00:00"
-    },
-    {
-      "model_name": "Google: Gemini 4 Carbon (batch)",
-      "model_id": "google/gemini-4-carbon:batch",
-      "vendor": "google",
-      "price": {
-        "input": 1.0,
-        "output": 5.0,
-        "blended": 2.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1048576,
-      "published_at": "2026-11-10T16:07:51+00:00"
-    },
-    {
-      "model_name": "Motif Technologies: Motif 3",
-      "model_id": "motif-technologies/motif-3",
-      "vendor": "motif-technologies",
-      "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "blended": 0.525
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 262144,
-      "published_at": "2026-11-02T21:35:34+00:00"
-    },
-    {
       "model_name": "KT: Mi:dm K 3.0 Pro",
       "model_id": "kt/midm-k-3.0-pro",
       "vendor": "kt",
@@ -535,7 +734,7 @@
         "blended": 0.35
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": null,
+      "aa_intelligence_index": 11.0,
       "categories": [
         "general",
         "text"
@@ -544,13 +743,13 @@
       "published_at": "2026-11-05T16:55:01+00:00"
     },
     {
-      "model_name": "Nex AGI: Nex-N2.6",
-      "model_id": "nex-agi/nex-n2.6",
-      "vendor": "nex-agi",
+      "model_name": "Baidu: ERNIE-Light-DT-1.0",
+      "model_id": "baidu/ernie-light-dt-1.0-intl",
+      "vendor": "baidu",
       "price": {
-        "input": 0.12,
-        "output": 0.4,
-        "blended": 0.19
+        "input": 1.13,
+        "output": 3.94,
+        "blended": 1.8325
       },
       "aa_quality_index": null,
       "aa_intelligence_index": null,
@@ -558,26 +757,45 @@
         "general",
         "text"
       ],
-      "context_length": 262144,
-      "published_at": "2026-11-10T03:46:19+00:00"
+      "context_length": 1024000,
+      "published_at": "2026-11-10T17:21:00+00:00"
     },
     {
-      "model_name": "Thinking Machines: Inkling 2 Small (free)",
-      "model_id": "thinkingmachines/inkling-2-small:free",
-      "vendor": "thinkingmachines",
+      "model_name": "Anthropic: Claude Fable 5.2",
+      "model_id": "anthropic/claude-fable-5.2",
+      "vendor": "anthropic",
       "price": {
-        "input": 0.0,
-        "output": 0.0,
-        "blended": 0.0
+        "input": 8.0,
+        "output": 40.0,
+        "blended": 16.0
       },
       "aa_quality_index": null,
-      "aa_intelligence_index": null,
+      "aa_intelligence_index": 65.0,
+      "categories": [
+        "coding",
+        "general",
+        "text"
+      ],
+      "context_length": 1000000,
+      "published_at": "2026-11-09T19:49:41+00:00"
+    },
+    {
+      "model_name": "Meta: Muse Ember",
+      "model_id": "meta/muse-ember",
+      "vendor": "meta",
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "blended": 0.2
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": 36.0,
       "categories": [
         "general",
         "text"
       ],
       "context_length": 1048576,
-      "published_at": "2026-11-09T22:04:07+00:00"
+      "published_at": "2026-11-09T18:07:28+00:00"
     },
     {
       "model_name": "Anthropic: Claude Fable 5.2 (batch)",
@@ -599,46 +817,9 @@
       "published_at": "2026-11-09T19:49:41+00:00"
     },
     {
-      "model_name": "Meta: Muse Ember",
-      "model_id": "meta/muse-ember",
-      "vendor": "meta",
-      "price": {
-        "input": 0.1,
-        "output": 0.5,
-        "blended": 0.2
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": 36.1,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1048576,
-      "published_at": "2026-11-09T18:07:28+00:00"
-    },
-    {
-      "model_name": "Anthropic: Claude Fable 5.2",
-      "model_id": "anthropic/claude-fable-5.2",
-      "vendor": "anthropic",
-      "price": {
-        "input": 8.0,
-        "output": 40.0,
-        "blended": 16.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": 64.8,
-      "categories": [
-        "coding",
-        "general",
-        "text"
-      ],
-      "context_length": 1000000,
-      "published_at": "2026-11-09T19:49:41+00:00"
-    },
-    {
-      "model_name": "LiquidAI: LFM3-1.7B (free)",
-      "model_id": "liquid/lfm-3-1.7b:free",
-      "vendor": "liquid",
+      "model_name": "Thinking Machines: Inkling 2 Small (free)",
+      "model_id": "thinkingmachines/inkling-2-small:free",
+      "vendor": "thinkingmachines",
       "price": {
         "input": 0.0,
         "output": 0.0,
@@ -650,8 +831,26 @@
         "general",
         "text"
       ],
+      "context_length": 1048576,
+      "published_at": "2026-11-09T22:04:07+00:00"
+    },
+    {
+      "model_name": "Nex AGI: Nex-N2.6",
+      "model_id": "nex-agi/nex-n2.6",
+      "vendor": "nex-agi",
+      "price": {
+        "input": 0.12,
+        "output": 0.4,
+        "blended": 0.19
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
       "context_length": 262144,
-      "published_at": "2026-11-06T23:57:57+00:00"
+      "published_at": "2026-11-10T03:46:19+00:00"
     },
     {
       "model_name": "LiquidAI: LFM3-1.7B",
@@ -661,6 +860,24 @@
         "input": 0.08,
         "output": 0.2,
         "blended": 0.11
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 262144,
+      "published_at": "2026-11-06T23:57:57+00:00"
+    },
+    {
+      "model_name": "LiquidAI: LFM3-1.7B (free)",
+      "model_id": "liquid/lfm-3-1.7b:free",
+      "vendor": "liquid",
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "blended": 0.0
       },
       "aa_quality_index": null,
       "aa_intelligence_index": null,
@@ -690,24 +907,6 @@
       "published_at": "2026-11-05T13:12:01+00:00"
     },
     {
-      "model_name": "Google: Gemini Omni 1.1 Flash",
-      "model_id": "google/gemini-omni-1.1-flash",
-      "vendor": "google",
-      "price": {
-        "input": 1.5,
-        "output": 9.0,
-        "blended": 3.375
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "text",
-        "video-gen"
-      ],
-      "context_length": 131072,
-      "published_at": "2026-11-04T20:54:28+00:00"
-    },
-    {
       "model_name": "Google: Gemini Omni 1.2 Flash",
       "model_id": "google/gemini-omni-1.2-flash",
       "vendor": "google",
@@ -724,6 +923,24 @@
       ],
       "context_length": 131072,
       "published_at": "2026-11-05T17:16:01+00:00"
+    },
+    {
+      "model_name": "Google: Gemini Omni 1.1 Flash",
+      "model_id": "google/gemini-omni-1.1-flash",
+      "vendor": "google",
+      "price": {
+        "input": 1.5,
+        "output": 9.0,
+        "blended": 3.375
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "text",
+        "video-gen"
+      ],
+      "context_length": 131072,
+      "published_at": "2026-11-04T20:54:28+00:00"
     },
     {
       "model_name": "Ricursive: Ripple 65B Preview",
@@ -744,24 +961,6 @@
       "published_at": "2026-11-04T19:03:10+00:00"
     },
     {
-      "model_name": "Crouton Alpha",
-      "model_id": "stealth/crouton-alpha",
-      "vendor": "stealth",
-      "price": {
-        "input": 0.0,
-        "output": 0.0,
-        "blended": 0.0
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1048576,
-      "published_at": "2026-11-03T01:38:50+00:00"
-    },
-    {
       "model_name": "Tencent: Hy4",
       "model_id": "tencent/hy4",
       "vendor": "tencent",
@@ -780,27 +979,9 @@
       "published_at": "2026-11-04T04:20:31+00:00"
     },
     {
-      "model_name": "Z.ai: GLM 5.3 FlashX Legal",
-      "model_id": "z-ai/glm-5.3-flashx-legal",
-      "vendor": "z-ai",
-      "price": {
-        "input": 0.37,
-        "output": 1.25,
-        "blended": 0.59
-      },
-      "aa_quality_index": null,
-      "aa_intelligence_index": null,
-      "categories": [
-        "general",
-        "text"
-      ],
-      "context_length": 1048576,
-      "published_at": "2026-11-02T13:29:14+00:00"
-    },
-    {
-      "model_name": "MiniMax: MiniMax M3.1 Flash (free)",
-      "model_id": "minimax/minimax-m3.1-flash:free",
-      "vendor": "minimax",
+      "model_name": "Crouton Alpha",
+      "model_id": "stealth/crouton-alpha",
+      "vendor": "stealth",
       "price": {
         "input": 0.0,
         "output": 0.0,
@@ -812,8 +993,8 @@
         "general",
         "text"
       ],
-      "context_length": 1000000,
-      "published_at": "2026-10-19T03:12:49+00:00"
+      "context_length": 1048576,
+      "published_at": "2026-11-03T01:38:50+00:00"
     },
     {
       "model_name": "Inception: Mercury 3",
@@ -832,6 +1013,24 @@
       ],
       "context_length": 1000000,
       "published_at": "2026-10-16T13:45:37+00:00"
+    },
+    {
+      "model_name": "MiniMax: MiniMax M3.1 Flash (free)",
+      "model_id": "minimax/minimax-m3.1-flash:free",
+      "vendor": "minimax",
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "blended": 0.0
+      },
+      "aa_quality_index": null,
+      "aa_intelligence_index": null,
+      "categories": [
+        "general",
+        "text"
+      ],
+      "context_length": 1000000,
+      "published_at": "2026-10-19T03:12:49+00:00"
     },
     {
       "model_name": "XingChen: Xing4.0 29B A4B (free)",

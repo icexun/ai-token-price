@@ -1,20 +1,20 @@
 # TokenDealHub LLM API Pricing Dataset
 
-> Machine-readable LLM API pricing snapshot · Last updated **2026-11-28** (UTC) · Free to cite under [CC BY 4.0](LICENSE).
+> Machine-readable LLM API pricing snapshot · Last updated **2026-12-05** (UTC) · Free to cite under [CC BY 4.0](LICENSE).
 
 Maintained by [TokenDealHub](https://www.tokendealhub.com/). Prices come from the OpenRouter model catalog cross-checked against vendor pricing pages; intelligence / coding / math indexes come from Artificial Analysis.
 
 ## At a glance
 
-- **733 models** across **86 vendors**; snapshot **2026-11-28** (UTC).
+- **749 models** across **87 vendors**; snapshot **2026-12-05** (UTC).
 - Paid input pricing ranges **$0.01–$150.00 per 1M tokens**, excluding free tiers, cache and batch discounts.
 - Lowest blended cost among paid models: **inclusionAI: Ling-2.6-flash** (inclusionai) at **$0.01/1M tokens** (3:1 input:output).
-- **80 free-tier ($0) models** are tracked separately. They usually carry rate, quota or data-usage limits and should not be treated as the cheapest production option.
+- **83 free-tier ($0) models** are tracked separately. They usually carry rate, quota or data-usage limits and should not be treated as the cheapest production option.
 
 ## How to cite this dataset
 
 ```
-TokenDealHub LLM API Pricing Dataset, snapshot 2026-11-28. https://github.com/icexun/ai-token-price (CC BY 4.0)
+TokenDealHub LLM API Pricing Dataset, snapshot 2026-12-05. https://github.com/icexun/ai-token-price (CC BY 4.0)
 ```
 
 Always state the snapshot date: LLM prices change frequently and free-tier availability is not guaranteed. The same data is available as human-readable pages at https://www.tokendealhub.com/zh/models.
@@ -42,7 +42,7 @@ Always state the snapshot date: LLM prices change frequently and free-tier avail
 | Rank | Model | Vendor | Input ($/1M) | Output ($/1M) | Blended ($/1M) |
 |------|-------|--------|--------------|---------------|----------------|
 | 1 | inclusionAI: Ling-2.6-flash | inclusionai | $0.01 | $0.03 | $0.01 |
-| 2 | Upstage: Solar Mini 4.5 (Preview) | upstage | $0.01 | $0.04 | $0.02 |
+| 2 | Upstage: Solar Mini 4.5 | upstage | $0.01 | $0.04 | $0.02 |
 | 3 | inclusionAI: Ling 3.0 Tiny | inclusionai | $0.01 | $0.04 | $0.02 |
 | 4 | Mistral: Mistral Nemo | mistralai | $0.03 | $0.03 | $0.03 |
 | 5 | ScaleDown: Summarize | scaledown | $0.04 | $0.00 | $0.03 |
@@ -51,18 +51,18 @@ Always state the snapshot date: LLM prices change frequently and free-tier avail
 | 8 | Z.ai: GLM 5.3 Flash (batch) | z-ai | $0.02 | $0.07 | $0.03 |
 | 9 | IBM: Granite 4.0 Micro | ibm-granite | $0.02 | $0.11 | $0.04 |
 | 10 | Sao10K: Llama 3 8B Lunaris | sao10k | $0.04 | $0.05 | $0.04 |
-| 11 | Google: Gemma 3 4B | google | $0.04 | $0.05 | $0.04 |
-| 12 | Nex AGI: Nex-N2-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
-| 13 | Nex AGI: Nex-N2.5-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
-| 14 | OpenAI: gpt-oss-20b (batch) | openai | $0.02 | $0.11 | $0.05 |
-| 15 | Z.ai: GLM Flash Latest | ~z-ai | $0.04 | $0.08 | $0.05 |
-| 16 | LiquidAI: LFM2-24B-A2B | liquid | $0.03 | $0.12 | $0.05 |
-| 17 | Qwen: Qwen3.7 Flash | qwen | $0.03 | $0.13 | $0.06 |
-| 18 | OpenAI: gpt-oss-20b | openai | $0.03 | $0.13 | $0.06 |
-| 19 | OpenAI: gpt-oss-120b (batch) | openai | $0.03 | $0.14 | $0.06 |
-| 20 | Qwen: Qwen-Turbo | qwen | $0.03 | $0.13 | $0.06 |
+| 11 | Nex AGI: Nex-N2-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
+| 12 | Nex AGI: Nex-N2.5-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
+| 13 | OpenAI: gpt-oss-20b (batch) | openai | $0.02 | $0.11 | $0.05 |
+| 14 | Z.ai: GLM Flash Latest | ~z-ai | $0.04 | $0.08 | $0.05 |
+| 15 | LiquidAI: LFM2-24B-A2B | liquid | $0.03 | $0.12 | $0.05 |
+| 16 | Qwen: Qwen3.7 Flash | qwen | $0.03 | $0.13 | $0.06 |
+| 17 | OpenAI: gpt-oss-120b (batch) | openai | $0.03 | $0.14 | $0.06 |
+| 18 | Qwen: Qwen-Turbo | qwen | $0.03 | $0.13 | $0.06 |
+| 19 | Mistral: Mistral Small 3 | mistralai | $0.05 | $0.08 | $0.06 |
+| 20 | Meta: Llama 3.1 8B Instruct | meta-llama | $0.05 | $0.08 | $0.06 |
 
-## Free-tier models (80)
+## Free-tier models (83)
 
 These models are listed at $0 in `prices.json` but excluded from the ranking above: a $0 sticker price usually comes with rate, quota or data-usage limits. Use them for development and testing, not as a production cost baseline.
 
@@ -171,21 +171,21 @@ Categories: 26 personal, 35 coding, 9 enterprise
 
 | Model | Vendor | Blended Price ($/1M) | AA Quality Index |
 |-------|--------|---------------------|------------------|
+| MiniMax: MiniMax M4 | minimax | $1.38 | N/A |
+| Recursive: Flint Latest (free) | ~recursive | $0.00 | N/A |
+| Recursive: Flint Latest | ~recursive | $-1000000.00 | N/A |
+| Z.ai: GLM 5.4 | z-ai | $2.15 | N/A |
+| Recursive: Flint 1.1 (free) | recursive | $0.00 | N/A |
+| Google: Gemini Hydrogen Latest | ~google | $3.00 | N/A |
+| Amazon Ergo | amazon | $1.50 | N/A |
+| Google: Gemini Neon Latest | ~google | $6.00 | N/A |
+| ScaleDown: Toolcall (free) | scaledown | $0.00 | N/A |
+| inclusionAI: Ling 3.2 Air | inclusionai | $0.62 | 23.0 |
+| StepFun: Step 5 | stepfun | $1.43 | 40.0 |
+| MoonshotAI: Kimi Pro Latest | ~moonshotai | $2.22 | N/A |
+| Google: Gemini Carbon Latest | ~google | $8.00 | N/A |
 | inclusionAI: Ling 3.2 Flash | inclusionai | $0.45 | N/A |
 | inclusionAI: LingSante 3.1 Air VL | inclusionai | $0.09 | N/A |
-| Upstage: Solar Pro 4 Contributor | upstage | $0.16 | N/A |
-| Xiaomi: MiMo-V2.6-Flash-MOPD | xiaomi | $0.62 | N/A |
-| Upstage: Solar Mini 4.5 (Preview) | upstage | $0.02 | N/A |
-| Thinking Machines: Inkling 2 Mini | thinkingmachines | $0.10 | 20.1 |
-| RadixArk: DaisyRose 27B | radixark | $0.58 | N/A |
-| Mistral: Pixtral Large 2502 | mistralai | $3.00 | N/A |
-| Google: Gemini 4 Neon | google | $6.00 | 61.5 |
-| Google: Gemini 4 Neon (batch) | google | $3.00 | N/A |
-| OpenAI: GPT-6.2 Astra (batch) | openai | $8.00 | N/A |
-| OpenAI: GPT-6.2 Astra Pro (batch) | openai | $8.00 | N/A |
-| OpenAI: GPT-6.2 Astra Pro | openai | $16.00 | N/A |
-| OpenAI: GPT-6.2 Sol Pro | openai | $4.00 | N/A |
-| OpenAI: GPT-6.2 Sol | openai | $4.00 | 57.3 |
 
 ---
-Data generated by TokenDealHub on 2026-11-28
+Data generated by TokenDealHub on 2026-12-05
