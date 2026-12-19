@@ -1,20 +1,20 @@
 # TokenDealHub LLM API Pricing Dataset
 
-> Machine-readable LLM API pricing snapshot · Last updated **2026-12-12** (UTC) · Free to cite under [CC BY 4.0](LICENSE).
+> Machine-readable LLM API pricing snapshot · Last updated **2026-12-19** (UTC) · Free to cite under [CC BY 4.0](LICENSE).
 
 Maintained by [TokenDealHub](https://www.tokendealhub.com/). Prices come from the OpenRouter model catalog cross-checked against vendor pricing pages; intelligence / coding / math indexes come from Artificial Analysis.
 
 ## At a glance
 
-- **769 models** across **87 vendors**; snapshot **2026-12-12** (UTC).
+- **783 models** across **88 vendors**; snapshot **2026-12-19** (UTC).
 - Paid input pricing ranges **$0.01–$150.00 per 1M tokens**, excluding free tiers, cache and batch discounts.
 - Lowest blended cost among paid models: **inclusionAI: Ling-2.6-flash** (inclusionai) at **$0.01/1M tokens** (3:1 input:output).
-- **85 free-tier ($0) models** are tracked separately. They usually carry rate, quota or data-usage limits and should not be treated as the cheapest production option.
+- **89 free-tier ($0) models** are tracked separately. They usually carry rate, quota or data-usage limits and should not be treated as the cheapest production option.
 
 ## How to cite this dataset
 
 ```
-TokenDealHub LLM API Pricing Dataset, snapshot 2026-12-12. https://github.com/icexun/ai-token-price (CC BY 4.0)
+TokenDealHub LLM API Pricing Dataset, snapshot 2026-12-19. https://github.com/icexun/ai-token-price (CC BY 4.0)
 ```
 
 Always state the snapshot date: LLM prices change frequently and free-tier availability is not guaranteed. The same data is available as human-readable pages at https://www.tokendealhub.com/zh/models.
@@ -42,27 +42,27 @@ Always state the snapshot date: LLM prices change frequently and free-tier avail
 | Rank | Model | Vendor | Input ($/1M) | Output ($/1M) | Blended ($/1M) |
 |------|-------|--------|--------------|---------------|----------------|
 | 1 | inclusionAI: Ling-2.6-flash | inclusionai | $0.01 | $0.03 | $0.01 |
-| 2 | Upstage: Solar Mini 4.5 | upstage | $0.01 | $0.04 | $0.02 |
-| 3 | inclusionAI: Ling 3.0 Tiny | inclusionai | $0.01 | $0.04 | $0.02 |
-| 4 | Mistral: Mistral Nemo | mistralai | $0.03 | $0.03 | $0.03 |
+| 2 | inclusionAI: Ling 3.0 Tiny | inclusionai | $0.01 | $0.04 | $0.02 |
+| 3 | Mistral: Mistral Nemo | mistralai | $0.03 | $0.03 | $0.03 |
+| 4 | ScaleDown: Summarize | scaledown | $0.04 | $0.00 | $0.03 |
 | 5 | ScaleDown: Extract | scaledown | $0.04 | $0.00 | $0.03 |
-| 6 | ScaleDown: Summarize | scaledown | $0.04 | $0.00 | $0.03 |
-| 7 | inclusionAI: Ling 3.0 Flash | inclusionai | $0.02 | $0.06 | $0.03 |
-| 8 | Z.ai: GLM 5.3 Flash (batch) | z-ai | $0.02 | $0.07 | $0.03 |
-| 9 | IBM: Granite 4.0 Micro | ibm-granite | $0.02 | $0.11 | $0.04 |
-| 10 | Thinking Machines: Inkling 2 Mini (TEE) | thinkingmachines | $0.02 | $0.10 | $0.04 |
-| 11 | Sao10K: Llama 3 8B Lunaris | sao10k | $0.04 | $0.05 | $0.04 |
-| 12 | Nex AGI: Nex-N2-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
-| 13 | Nex AGI: Nex-N2.5-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
-| 14 | NVIDIA: Nemotron 3.5 Lightning | nvidia | $0.03 | $0.10 | $0.04 |
-| 15 | OpenAI: gpt-oss-20b (batch) | openai | $0.02 | $0.11 | $0.05 |
-| 16 | Z.ai: GLM Flash Latest | ~z-ai | $0.04 | $0.08 | $0.05 |
-| 17 | LiquidAI: LFM2-24B-A2B | liquid | $0.03 | $0.12 | $0.05 |
-| 18 | Google: Gemma 4 26B A4B  (TEE) | google | $0.03 | $0.12 | $0.05 |
-| 19 | Qwen: Qwen4 35B A3B | qwen | $0.02 | $0.14 | $0.05 |
-| 20 | Qwen: Qwen3.7 Flash | qwen | $0.03 | $0.13 | $0.06 |
+| 6 | inclusionAI: Ling 3.0 Flash | inclusionai | $0.02 | $0.06 | $0.03 |
+| 7 | Z.ai: GLM 5.3 Flash (batch) | z-ai | $0.02 | $0.07 | $0.03 |
+| 8 | IBM: Granite 4.0 Micro | ibm-granite | $0.02 | $0.11 | $0.04 |
+| 9 | Sao10K: Llama 3 8B Lunaris | sao10k | $0.04 | $0.05 | $0.04 |
+| 10 | Thinking Machines: Inkling 2 Mini | thinkingmachines | $0.02 | $0.10 | $0.04 |
+| 11 | Nex AGI: Nex-N2-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
+| 12 | Nex AGI: Nex-N2.5-Mini | nex-agi | $0.03 | $0.10 | $0.04 |
+| 13 | OpenAI: gpt-oss-20b (batch) | openai | $0.02 | $0.11 | $0.05 |
+| 14 | Upstage: Solar Mini 4.5 | upstage | $0.03 | $0.12 | $0.05 |
+| 15 | LiquidAI: LFM2-24B-A2B | liquid | $0.03 | $0.12 | $0.05 |
+| 16 | Google: Gemma 4 26B A4B  | google | $0.03 | $0.12 | $0.05 |
+| 17 | Qwen: Qwen3.7 Flash | qwen | $0.03 | $0.13 | $0.06 |
+| 18 | OpenAI: gpt-oss-20b | openai | $0.03 | $0.13 | $0.06 |
+| 19 | OpenAI: gpt-oss-120b (batch) | openai | $0.03 | $0.14 | $0.06 |
+| 20 | Qwen: Qwen-Turbo | qwen | $0.03 | $0.13 | $0.06 |
 
-## Free-tier models (85)
+## Free-tier models (89)
 
 These models are listed at $0 in `prices.json` but excluded from the ranking above: a $0 sticker price usually comes with rate, quota or data-usage limits. Use them for development and testing, not as a production cost baseline.
 
@@ -171,21 +171,21 @@ Categories: 26 personal, 35 coding, 9 enterprise
 
 | Model | Vendor | Blended Price ($/1M) | AA Quality Index |
 |-------|--------|---------------------|------------------|
-| Meta: Muse Ember 1.1 (free) | meta | $0.00 | N/A |
+| Mistral: Mistral 5 Flash | mistralai | $0.12 | N/A |
+| Mistral: Mistral 5 Nano | mistralai | $0.06 | N/A |
+| DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) | deepseek | $0.81 | N/A |
+| Google: Lyria 4 | google | $0.00 | N/A |
+| Meta: Muse Ember 1.1 | meta | $0.14 | 41.0 |
+| DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | deepseek | $0.07 | N/A |
+| MagicPath: Juice 1 | juice | $6.80 | N/A |
+| ScaleDown: Toolcall Fast (free) | scaledown | $0.00 | N/A |
+| Qwen: Qwen3.8 Flash Next | qwen | $0.24 | 28.0 |
+| DeepSeek: DeepSeek V4.1 Flash 1214 | deepseek | $0.14 | N/A |
+| OpenAI: GPT-6.3 Astra (batch) | openai | $8.00 | N/A |
+| OpenAI: GPT-6.3 Astra | openai | $16.00 | 64.0 |
 | Google: Nano Banana 3 | google | $3.00 | N/A |
-| Qwen: Qwen4 35B A3B (TEE) | qwen | $0.10 | N/A |
-| Amazon Ergo (TEE) | amazon | $1.17 | N/A |
-| Thinking Machines: Inkling 2 Mini (TEE) | thinkingmachines | $0.04 | N/A |
-| Qwen: Qwen4 35B A3B | qwen | $0.05 | 25.0 |
-| Tinsel Alpha | stealth | $0.00 | N/A |
-| Recursive: Flint Latest (free) | ~recursive | $0.00 | N/A |
-| MiniMax: MiniMax M4 | minimax | $1.38 | 47.0 |
-| Z.ai: GLM 5.4 | z-ai | $2.15 | 42.0 |
-| Recursive: Flint Latest | ~recursive | $-1000000.00 | N/A |
-| Recursive: Flint 1.1 (free) | recursive | $0.00 | N/A |
-| Google: Gemini Carbon Latest | ~google | $8.00 | N/A |
-| inclusionAI: Ling 3.2 Air | inclusionai | $0.62 | 23.0 |
-| ScaleDown: Toolcall (free) | scaledown | $0.00 | N/A |
+| Meta: Muse Ember 1.1 (free) | meta | $0.00 | N/A |
+| Amazon Ergo (TEE) | amazon | $1.30 | N/A |
 
 ---
-Data generated by TokenDealHub on 2026-12-12
+Data generated by TokenDealHub on 2026-12-19
